@@ -9,9 +9,7 @@ using Robust.Shared;
 using Robust.Shared.Configuration;
 
 [CVarDefs]
-public sealed partial class
-
-    ConsentSystemCCVars : CVars
+public sealed partial class ConsentSystemCCVars : CVars
 {
     /// <summary>
     /// How many characters the consent text can be.
